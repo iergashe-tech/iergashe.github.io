@@ -66,13 +66,15 @@ const projects = [
         caption: "We kept the airframe and controller fixed and tried four sensor combinations. Each drone had to find a heat source and return to the entrance."
       }
     ],
-    context: "Carnegie Mellon · Mobile Robotics · Fall 2026",
-    intro: "At first, we tuned a controller for each airframe. That made it hard to tell whether a faster lap came from better hardware or better tuning.",
+    context: "Carnegie Mellon · 16362 Mobile Robot Algorithms · Fall 2026",
+    intro: "For our final project in CMU’s 16-362 Mobile Robot Algorithms Laboratory, my teammates and I developed a drone co-design platform in Python and MuJoCo. Our goal was to optimize a drone’s physical design alongside the algorithms responsible for its autonomous behavior, given a specific task, environment and budget.",
     details: [
-      "My teammates and I built a simulator in Python and MuJoCo for racing, payload delivery and cave exploration. We used reinforcement learning to train one racing pilot on 2,048 drone designs. That let us compare different arms, propellers, motors and batteries with the same pilot.",
-      "Our fastest design cut lap time from 2.47 to 2.23 seconds, but energy use rose from 1.73 to 2.15 Wh per lap. The most efficient design used 0.81 Wh and finished in 2.82 seconds.",
-      "I also tested how the drone handled disturbances. After I adjusted the timing along the flight path, the drone finished 38 of 40 held-out races, up from 7.",
-      "For the cave search, I implemented mapping and replanning in flight. On the flat course, the drone with 2D LiDAR and a thermal camera was the first home at 27.1 seconds. In a second cave with a vertical shaft, both 2D LiDAR setups timed out."
+      "We structured the platform around two optimization loops. The outer loop used CMA-ES to explore combinations of motors, propellers, batteries and frame geometries. Each configuration produced a different set of vehicle dynamics, including mass, inertia, drag and available thrust. The inner loop evaluated how effectively each drone could complete its assigned task through trajectory planning and flight control.",
+      "For autonomous racing, we initially implemented a cascaded position and rate controller. We later trained a reinforcement learning policy across 2,048 drone configurations, allowing the controller to adapt to different vehicle dynamics. The policy used the drone’s estimated state, physical parameters and upcoming gate positions to generate thrust and angular velocity commands.",
+      "I worked on trajectory timing and robustness, investigating how the drone responded to disturbances while following a planned flight path. Adjusting the timing along the trajectory improved race completion from 7 to 38 out of 40 test scenarios.",
+      "We extended the platform to autonomous cave exploration, where the drone had to locate a heat source in an unfamiliar, low-light environment and return to its starting position. I worked on mapping and online path replanning, exploring how the drone’s position and orientation, sensor observations and evolving map informed its navigation decisions.",
+      "This also gave us an opportunity to study how sensor selection affects localization, mapping and planning. We compared four combinations of LiDAR, depth, RGB and thermal cameras. While 2D LiDAR performed well in horizontal tunnels, its limited vertical perception became a significant constraint when navigating shafts. Both planar configurations failed the vertical exploration task, while the 3D LiDAR and thermal camera configuration completed it in 36 seconds.",
+      "Across our racing experiments, the co-design framework produced a 9.8% reduction in lap time when optimized for speed and a 53% reduction in energy consumption when optimized for efficiency. The project brought together vehicle dynamics, perception, motion planning and feedback control, demonstrating how decisions in each area influence the overall design of a mobile robot."
     ],
     references: [
       ["Robot Co-design: Beyond the Monotone Case", "https://arxiv.org/abs/1902.05880"],
