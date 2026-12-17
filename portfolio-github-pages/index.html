@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="">
+  <title>Engineering portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="assets/open-sans-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="bench.js"></script>
+</head>
+<body>
+  <a class="skip" href="#objects">Skip to projects</a>
+  <main>
+    <header>
+      <h1></h1>
+    </header>
+    <section class="workspace" id="bench" aria-label="Interactive workbench">
+      <div class="mat"><div id="objects" tabindex="-1"></div></div>
+    </section>
+    <noscript>Enable JavaScript to view the projects.</noscript>
+    <section id="about" aria-labelledby="about-title" tabindex="-1">
+      <h2 id="about-title"></h2>
+      <div id="bio">
+        <div class="links"><a id="email">Email me</a><a id="linkedin">LinkedIn</a></div>
+      </div>
+    </section>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="sheetbar"><button id="close" type="button" aria-label="Close">Close</button></div>
+    <article id="notes"></article>
+  </dialog>
+  <dialog id="viewer" aria-label="Enlarged project image">
+    <div class="sheetbar">
+      <button id="zoom" type="button">Zoom in</button>
+      <button id="back" type="button" autofocus>Back to project</button>
+    </div>
+    <div id="viewport" tabindex="0" aria-label="Project image">
+      <img id="enlarged" alt="">
+    </div>
+  </dialog>
+</body>
+</html>
