@@ -40,8 +40,9 @@ const projects = [
     context: "PreScalar · Hardware internship · Summer 2026",
     intro: "At PreScalar, I built a station that can flash firmware and run tests on four NVIDIA Jetson Orin modules at once.",
     details: [
-      "I started with the mounting plate you see in the assembly sequence. I designed the custom parts in Onshape, 3D-printed and laser-cut them, then wired each of the four positions by hand.",
-      "I wrote the software that runs the hardware-in-the-loop tests. The operator can start a batch from one screen and follow each module’s progress through flashing and end-of-line testing, with live telemetry for all four."
+      "I designed the mechanical assembly in Onshape and fabricated custom mounting plates, module enclosures and camera mounts using 3D printing and laser cutting. I also handled the electrical integration and wiring of all four independent test bays.",
+      "I developed the complete software stack for the fixture, from the firmware flashing scripts to the camera drivers responsible for scanning each Jetson’s barcode. Each module’s serial number was associated with its corresponding test bay, allowing the system to track individual devices throughout the provisioning and testing process.",
+      "I also wrote the provisioning driver and integrated it with the flashing and end-of-line testing workflows. I developed a centralized operator interface that allowed all four bays to run concurrently, displaying real-time telemetry, execution logs and individual test results for each module."
     ]
   },
   {
