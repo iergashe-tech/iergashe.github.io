@@ -107,10 +107,10 @@ const projects = [
       }
     ],
     context: "Hackberry Pi Hackathon · First place, general track",
-    intro: "My teammate and I had a week to build SecBot, a rover that could find its way around a room it had never seen.",
+    intro: "My friend Omar and I had a week to build SecBot, a rover that could find its way around a room it had never seen. We entereed the general track for the Hackberry Pi CMU Hardware Hackathon, we won.",
     details: [
-      "I drew the chassis in AutoCAD, laser-cut it and wired the sensors to a Raspberry Pi 5. The round unit on top is the LiDAR. It scans a full circle around the rover while encoders measure how far the wheels turn.",
-      "I combined those readings to estimate SecBot’s position and update a 2D occupancy grid as it drove. That’s the map on the laptop in the second photo. SecBot also used the scans to steer around moving obstacles."
+      "We drew the chassis in AutoCAD, laser-cut it and wired the sensors to a Raspberry Pi 5. The round unit on top is the RP LiDAR. It scans a full circle around the rover while encoders measure how far the wheels turn.",
+      "We combined those readings to estimate SecBot’s position and update a 2D occupancy grid as it drove. That’s the map on the laptop in the second photo. SecBot also used the scans to steer around moving obstacles."
     ]
   },
   {
