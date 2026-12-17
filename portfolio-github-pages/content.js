@@ -5,8 +5,8 @@ const profile = {
   "description": "Iskandar Ergashev’s engineering portfolio.",
   "aboutHeading": "About Me",
   "about": [
-    "I'm Iskandar Ergashev. I study electrical and computer engineering at Carnegie Mellon, with a minor in robotics. I expect to graduate in May 2028.",
-    "At PreScalar, I designed and wired a test fixture for four Jetson modules and wrote the software to run it. At the Mellon Institute, I packaged simulation code for researchers."
+    "Hello! I'm Iskandar Ergashev, currently a 3rd Year Junior studying Electrical and Computer Engineering at CMU and minoring in Robotics.",
+    "I like designing Robots full stack and have strong hands-on experience from personal projects and intenrships. I'm currently really interested in AV and the Physical AI industry."
   ],
   "email": "iergashe@andrew.cmu.edu",
   "linkedIn": "https://www.linkedin.com/in/iskan-erg"
