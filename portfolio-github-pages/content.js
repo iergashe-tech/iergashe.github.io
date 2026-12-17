@@ -6,7 +6,8 @@ const profile = {
   "aboutHeading": "About Me",
   "about": [
     "Hello! I'm Iskandar Ergashev, currently a 3rd Year Junior studying Electrical and Computer Engineering at CMU and minoring in Robotics.",
-    "I like designing Robots full stack and have strong hands-on experience from personal projects and intenrships. I'm currently really interested in AV and the Physical AI industry."
+    "I like designing Robots full stack and have strong hands-on experience from personal projects (check them out above!) and intenrships. I'm currently really interested in AV and the Physical AI industry.",
+    "A lot of my work and experience has been around hardware integration and robotic bring-up. I’ve worked on projects involving LiDAR, sensor fusion, and moving robots, taken courses in logic design and robot algorithms, and circuit analysis, and spent a lot of time working with both software and hardware."
   ],
   "email": "iergashe@andrew.cmu.edu",
   "linkedIn": "https://www.linkedin.com/in/iskan-erg"
