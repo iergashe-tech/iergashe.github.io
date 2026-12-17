@@ -130,10 +130,11 @@ const projects = [
     title: "Scientific simulation toolkit",
     image: "assets/software.webp",
     context: "Mellon Institute · SURA fellowship · Summer 2025",
-    intro: "At the Mellon Institute, I turned the research group’s simulation code into a Python package that researchers could install with Conda.",
+    intro: "Through Carnegie Mellon’s Summer Undergraduate Research Apprenticeship (SURA) program, I worked under Maria Kurnikova and Ben Koby in the Department of Theoretical Chemistry at the Mellon Institute. My research focused on making scientific simulation tools more accessible to researchers.",
     details: [
-      "I split the codebase into modules and managed releases across the group’s environments. I also set up GitHub Actions to run unit tests and code quality checks whenever the team changed the code.",
-      "That gave researchers working on separate Git branches a way to check their changes before merging them back into the shared package."
+      "I modernized the existing simulation workflow by replacing legacy shell scripts with Python, restructuring the codebase into reusable modules and managing software dependencies across different computing environments.",
+      "I also implemented automated testing and code quality checks through GitHub Actions, allowing researchers to validate their changes before merging them into the shared codebase.",
+      "The project culminated in the publication of my first Anaconda package, allowing researchers to install and run the simulation toolkit through Conda."
     ]
   },
   {
